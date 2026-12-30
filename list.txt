@@ -1,4 +1,4 @@
-web.prod.cloud.netflix.com
-android.prod.cloud.netflix.com
-ios.prod.cloud.netflix.com
-prod.cloud.netflix.com
+||web.prod.cloud.netflix.com^
+||android.prod.cloud.netflix.com^
+||ios.prod.cloud.netflix.com^
+||prod.cloud.netflix.com^^
